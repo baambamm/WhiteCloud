@@ -100,7 +100,7 @@ html:has(#serviceGallery[open]) .review-float{visibility:hidden}
   <noscript>
     <div class="services">
       <article class="service"><div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&amp;fit=crop&amp;w=1400&amp;q=90')"></div><div class="service-body"><h3>Office Cleaning</h3><p>Recurring cleaning for desks, floors, kitchens, restrooms and the everyday details your team notices.</p></div></article>
-      <article class="service"><div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1400&amp;q=90')"></div><div class="service-body"><h3>Deep Cleaning</h3><p>A more detailed reset for high-traffic spaces, buildup, neglected areas and important business moments.</p></div></article>
+      <article class="service"><div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=1400&amp;q=90')"></div><div class="service-body"><h3>Deep Cleaning</h3><p>A more detailed reset for high-traffic spaces, buildup, neglected areas and important business moments.</p></div></article>
       <article class="service"><div class="service-image" style="background-image:url('https://images.unsplash.com/photo-1571624436279-b272aff752b5?auto=format&amp;fit=crop&amp;w=1400&amp;q=90')"></div><div class="service-body"><h3>Commercial Spaces</h3><p>Flexible cleaning for studios, retail, property offices and other professional environments.</p></div></article>
     </div>
   </noscript>
@@ -190,9 +190,9 @@ const SERVICE_CATALOG = [
     summary: 'A more detailed reset for high-traffic spaces, buildup, neglected areas and important business moments.',
     detail: 'Deep cleaning is a more detailed reset for spaces that see heavy use. It focuses on buildup, high-traffic areas and places that are easy to miss in routine visits, including edges, fixtures and surfaces that need extra attention before an important business moment.',
     photos: [
-      { id: '1524758631624-e2822e304c36', alt: 'Furnished lounge with chairs, a sofa and large windows', card: true },
-      { id: '1585421514284-efb74c2b69ba', alt: 'Gloved hands wiping a white surface with a cloth and spray bottle' },
-      { id: '1603712725038-e9334ae8f39f', alt: 'Person mopping a polished lobby floor near glass entrance doors' }
+      { id: '1497366216548-37526070297c', alt: 'Modern office break area with a black refrigerator, dark cabinetry, a wood bookshelf and a glass-walled hallway', card: true },
+      { id: '1497366754035-f200968a6e72', alt: 'Glass-walled office hallway with black frames, pendant lights and a polished floor' },
+      { src: 'images/deep-cleaning-black-gloves.jpg', alt: 'Hands in black gloves wiping a white surface with a cloth and spray bottle' }
     ]
   },
   {
@@ -248,7 +248,7 @@ let galleryOpener = null;
 let swipeStartX = 0;
 
 function photoUrl(photo, width) {
-  return unsplash(photo.id, width, 82);
+  return photo.src || unsplash(photo.id, width, 82);
 }
 
 function showGalleryPhoto(index) {
